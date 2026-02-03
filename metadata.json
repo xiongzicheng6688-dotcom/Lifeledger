@@ -1,0 +1,5 @@
+{
+  "name": "LifeLedger",
+  "description": "A clean, aesthetic personal finance tracker for students and individuals. Track income and expenses with specific categories, visualize trends with charts, and manage your monthly and yearly balance.",
+  "requestFramePermissions": []
+}
